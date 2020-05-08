@@ -49,3 +49,13 @@ Which is the same as invoking `phpcbf` like this:
 ```cli
 $ phpcbf <dir-or-file> --standard=vendor/netherphp/standards/NetherCS
 ```
+
+# PHP_CodeSniffer Standards Composer Installer
+
+If you install `dealerdirect/phpcodesniffer-composer-installer` after installing `netherphp/standards` then NetherCS will be detected as an installed standard by `phpcs`. This seems like an important step to get the `phpcs` autoloader to work as expected if you are trying to use a custom linter in your IDE to work rather than the command line interface provided by this package.
+
+```cli
+$ phpcs -i
+The installed coding standards are PSR12, PSR2, Zend, PEAR, MySource, Squiz, PSR1 and NetherCS
+```
+
